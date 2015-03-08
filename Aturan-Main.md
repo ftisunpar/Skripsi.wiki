@@ -19,6 +19,8 @@ Bersama saya, target pencapaian diseragamkan, yaitu:
 
 Definisi pencapaian adalah sudah direview dan disetujui oleh saya, artinya Anda sudah menyelesaikan dua minggu sebelumnya supaya bisa saya review. Makin cepat makin baik, dan tidak menutup kemungkinan jika 1 target sudah tercapai, langsung maju ke berikutnya.
 
+Pengambilan kedua pada umumnya tidak dilayani, dan hanya diijinkan jika progres sudah mencapai 90% pada saat pengambilan pertama.
+
 Skripsi bersama saya _bukan sekedar menulis dokumen_. Subbab2 berikut menjelaskan ekspektasi saya pada setiap target.
 
 ## Pendahuluan
