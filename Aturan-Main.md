@@ -1,1 +1,1 @@
-Mohon maaf, dokumen ini sudah pindah ke alamat [http://pascalalfadian.github.io/#aturan-main-skripsi](http://pascalalfadian.github.io/#aturan-main-skripsi)
+Mohon maaf, dokumen ini sudah pindah ke alamat [http://pascalalfadian.github.io/#aturan-main-skripsi](http://pascalalfadian.github.io/#skripsi)
